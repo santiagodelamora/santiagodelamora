@@ -102,18 +102,32 @@ I'm self-taught and passionate about programming and software development.
 ### Cisco Networking Academy
 <p align="center">
     <img alt="Linux Essentials" src="https://img.shields.io/badge/Linux_Essentials-Apr_5%2C_2026-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white">
+    &emsp;
     <img alt="C++ Essentials 1" src="https://img.shields.io/badge/C%2B%2B_Essentials_1-Jun_14%2C_2026-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white">
 </p>
 
 ### Sololearn
 <p align="center">
     <img alt="Python Developer" src="https://img.shields.io/badge/Python_Developer-Jul_5%2C_2025-149EF2?style=for-the-badge&logo=sololearn&logoColor=white">
+    &emsp;
     <img alt="Java Intermediate" src="https://img.shields.io/badge/Java_Intermediate-Jul_6%2C_2025-149EF2?style=for-the-badge&logo=sololearn&logoColor=white">
+</p>
+
+<p align="center">
     <img alt="JavaScript Intermediate" src="https://img.shields.io/badge/JavaScript_Intermediate-Jul_11%2C_2025-149EF2?style=for-the-badge&logo=sololearn&logoColor=white">
+    &emsp;
     <img alt="Web Development" src="https://img.shields.io/badge/Web_Development-Jul_27%2C_2025-149EF2?style=for-the-badge&logo=sololearn&logoColor=white">
-    <img alt="Prompt Engineering" src="https://img.shields.io/badge/Prompt_Engineering-Jul_27%2C_2025-149EF2?style=for-the-badge&logo=sololearn&logoColor=white">
+</p>
+
+<p align="center">
     <img alt="Introduction to SQL" src="https://img.shields.io/badge/Introduction_to_SQL-Dec_22%2C_2025-149EF2?style=for-the-badge&logo=sololearn&logoColor=white">
+    &emsp;
     <img alt="SQL Intermediate" src="https://img.shields.io/badge/SQL_Intermediate-Dec_27%2C_2025-149EF2?style=for-the-badge&logo=sololearn&logoColor=white">
+</p>
+
+<p align="center">
+    <img alt="Prompt Engineering" src="https://img.shields.io/badge/Prompt_Engineering-Jul_27%2C_2025-149EF2?style=for-the-badge&logo=sololearn&logoColor=white">
+    &emsp;
     <img alt="Vibe Coding" src="https://img.shields.io/badge/Vibe_Coding-Dec_27%2C_2025-149EF2?style=for-the-badge&logo=sololearn&logoColor=white">
 </p>
 
