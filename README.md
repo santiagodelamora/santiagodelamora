@@ -132,7 +132,11 @@ I'm self-taught and passionate about programming and software development.
 
 ## 📊 GitHub stats
 
+### 🗂️ All time
+
 <div align="center">
+
+<sub>Totals since I joined GitHub.</sub>
 
 <img height="170" src="https://raw.githubusercontent.com/santiagodelamora/santiagodelamora/main/profile/stats.svg" alt="GitHub stats" />
 <img height="170" src="https://raw.githubusercontent.com/santiagodelamora/santiagodelamora/main/profile/top-langs.svg" alt="Top languages" />
@@ -141,9 +145,18 @@ I'm self-taught and passionate about programming and software development.
 
 <img width="100%" src="https://raw.githubusercontent.com/santiagodelamora/santiagodelamora/main/profile/profile-details.svg" alt="Profile details" />
 
-<img width="32%" src="https://raw.githubusercontent.com/santiagodelamora/santiagodelamora/main/profile/repos-per-language.svg" alt="Repos per language" />
-<img width="32%" src="https://raw.githubusercontent.com/santiagodelamora/santiagodelamora/main/profile/most-commit-language.svg" alt="Most commit language" />
-<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=santiagodelamora&theme=github_dark&utcOffset=-6" alt="Productive time" />
+<img width="49%" src="https://raw.githubusercontent.com/santiagodelamora/santiagodelamora/main/profile/repos-per-language.svg" alt="Repos per language" />
+<img width="49%" src="https://raw.githubusercontent.com/santiagodelamora/santiagodelamora/main/profile/most-commit-language.svg" alt="Most commit language" />
+
+</div>
+
+### 📅 Last 12 months
+
+<div align="center">
+
+<sub>Rolling window: the 12 months up to today.</sub>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=santiagodelamora&theme=github_dark&utcOffset=-6" alt="Productive time" />
 
 <img width="100%" src="https://raw.githubusercontent.com/santiagodelamora/santiagodelamora/main/profile-3d-contrib/profile-sunset.svg" alt="3D contribution calendar" />
 
