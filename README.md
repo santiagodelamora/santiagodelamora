@@ -136,8 +136,6 @@ I'm self-taught and passionate about programming and software development.
 
 <div align="center">
 
-<sub>Totals since I joined GitHub.</sub>
-
 <img height="170" src="https://raw.githubusercontent.com/santiagodelamora/santiagodelamora/main/profile/stats.svg" alt="GitHub stats" />
 <img height="170" src="https://raw.githubusercontent.com/santiagodelamora/santiagodelamora/main/profile/top-langs.svg" alt="Top languages" />
 
@@ -153,8 +151,6 @@ I'm self-taught and passionate about programming and software development.
 ### 📅 Last 12 months
 
 <div align="center">
-
-<sub>Rolling window: the 12 months up to today.</sub>
 
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=santiagodelamora&theme=github_dark&utcOffset=-6" alt="Productive time" />
 
